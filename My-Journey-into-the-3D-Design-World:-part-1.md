@@ -1,7 +1,7 @@
 # Information
 
 * Date: 04/08
-* Summary: we learnt different design techniques for FreeCAD
+* Summary: we learnt how to create freecad designs using constructive geometry. 
 
 
 # Objectives:
