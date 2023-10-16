@@ -9,5 +9,6 @@ We learnt the basic operations of Inkscape, doing draws by hand and by construct
 
 # Gallery
 
+![Pikachu Weird](https://github.com/OscarMrZ/mechatronics/blob/main/inkscape/pikachu_weird.png)
 
 
