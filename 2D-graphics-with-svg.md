@@ -7,3 +7,7 @@
 
 We learnt the basic operations of Inkscape, doing draws by hand and by constructive geometry. We also talked about the operation tree in order to work with algorithms, and the limitations of the software in doing that. 
 
+# Gallery
+
+
+
