@@ -1,3 +1,3 @@
-Welcome to the mechatronics wiki!
+Enter, if you dare, the Chamber of Mechatronics Secrets. May your pull requests be ever in balance with the Force.
 
-I will post here about my activities in the Mechatronics subject at URJC. 
+(Warning: wild robots)
