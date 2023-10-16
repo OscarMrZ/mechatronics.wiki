@@ -1,6 +1,6 @@
 # Information
 
-* Date: 04/08 and 09/08
+* Date: 04/08
 * Summary: we learnt different design techniques for FreeCAD
 
 
