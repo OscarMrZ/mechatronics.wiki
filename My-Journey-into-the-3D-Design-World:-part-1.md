@@ -24,4 +24,8 @@ Switched gears and tried some practical stuff. Started designing a simple object
 
 # Gallery
 
+![Castle](https://github.com/OscarMrZ/mechatronics/blob/main/freecad/basic/castle.png)
+
+![Doing a drill](https://github.com/OscarMrZ/mechatronics/blob/main/freecad/basic/boolean_ops.png)
+
 
