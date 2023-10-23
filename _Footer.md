@@ -1,0 +1,1 @@
+All my content is under the GPLv3
