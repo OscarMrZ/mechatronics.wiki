@@ -1,5 +1,7 @@
 ## Introduction
 
+![](https://media.giphy.com/media/3ornjM1r314mIh5ZK0/giphy.gif)
+
 Although it's a little bit late in the year, I wanted to talk a bit about the things I learned about 3D printing during my time in the mechatronics subject. In reality, I think 3D printing has become extremely easy, and it boils down to setting the right parameters in the slicer and using hairspray. That's if you want perfect results, of course.
 
 ## My printer
